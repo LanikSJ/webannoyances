@@ -1,7 +1,7 @@
 ! Title: Web Annoyances Ultralist - Floating Annoyances (CSS Style Modifications & Companion Filters)
-! Checksum: Y8MZDa4qjrA8UUieI2ALRg
-! Last modified: 2026-11-23 19:50 UTC
-! Version: 202611231950
+! Checksum: XiWrAOPVU07PRy1GFwjYYw
+! Last modified: 2026-11-30 20:47 UTC
+! Version: 202611302047
 ! Expires: 2 Days (Update Frequency)
 ! Description: Web Annoyances Ultralist Sublist for Floating Annoyances - Modify site elements using CSS modifications to fix floating items that block screen real estate - Primarily used to "pin-in-place" sticky headers, dickbars, floating headers, floating videos, scrolling headers, scrolling videos, stickynavs and other distracting page elements.
 ! Homepage: https://github.com/LanikSJ/webannoyances
@@ -1349,7 +1349,7 @@ blockchain.com##.scrolling:style(position: absolute !important;)
 blockchainmind.com,leaderpost.com,thestarphoenix.com,thewalrus.ca##.masthead:style(position: absolute !important;)
 blockshopper.com###main .header .navbar-toggle:style(position: absolute !important;)
 blockshopper.com##.breadcrumb:style(margin-top: 0 !important;)
-blockstack.org,crikey.com.au,f5.com,find.xyz,futurism.com,goodreads.com,lesswrong.com,wccftech.com##.headroom:style(position: absolute !important; transform: none !important;)
+blockstack.org,crikey.com.au,f5.com,futurism.com,goodreads.com,lesswrong.com,wccftech.com##.headroom:style(position: absolute !important; transform: none !important;)
 blockstream.com##.menu.huge.inverted.fixed.ui:style(position: relative !important;)
 blocktrades.us##.form-tablet:style(position: absolute !important;)
 blocktrades.us##.to-top-wrapper
@@ -1645,7 +1645,6 @@ calgarysun.com,canoe.com,edmontonsun.com,ottawasun.com,torontosun.com,winnipegsu
 calgarysun.com,canoe.com,edmontonsun.com,ottawasun.com,torontosun.com,winnipegsun.com##.widget-fixed.widget:style(position: relative !important; top: 0 !important;)
 calgarysun.com,edmontonsun.com,ottawasun.com,torontosun.com,winnipegsun.com##.header-is-sticky .desktop .nav-wrap .nav-search-wrapper, .header-is-sticky .tablet .nav-wrap .nav-search-wrapper:style(margin-left: 116px !important;)
 californiasunday.com##.navigation-bar, .site-nav:style(position: absolute !important;)
-caloriecalc.net##.is-sticky.topbar:style(position: absolute !important;)
 cam4.com##[data-section-id="Header"]:style(position: relative !important;)
 cammodeldirectory.com##.topbar:style(position: absolute !important; transform: none !important;)
 cammodeldirectory.com,technologyreview.com##.headroom
@@ -3078,7 +3077,7 @@ esolutions.se##.navbar:style(position: absolute !important; min-height: 92px !im
 espn.com###global-header:style(position: relative !important;)
 espn.com###news-feed:style(position: relative !important; top: 0 !important;)
 espn.com##.container-wrapper:style(overflow: unset !important;)
-espnpressroom.com,techowns.com###main-nav:style(position: relative !important;)
+espnpressroom.com###main-nav:style(position: relative !important;)
 esquire.*##.content-nav-active.sticky.nav, .nav, .sticky.nav:style(position: relative !important; top: 0 !important;)
 esquire.*##.link-txt.link.nav--secondary--link
 esquire.*,harpersbazaar.com,investors.com,marieclaire.com,oprahdaily.com,popularmechanics.com,roadandtrack.com,runnersworld.com,shondaland.com,townandcountrymag.com##.nav-placeholder
