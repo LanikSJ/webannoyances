@@ -1,8 +1,8 @@
 ! Title: Web Annoyances Ultralist - Ad Placeholder Filters
-! Checksum: Lvyc-E-3I7scWTHXd4U_Dg
-! Last modified: 2026-06-22 13:40 UTC
-! Version: 202606221340
-! Last Modified: 2026-02-09 08:54 UTC
+! Checksum: 3Zj-1XWg7dKTGXBX9iTCTA
+! Last modified: 2026-12-07 06:02 UTC
+! Version: 202612070602
+! Last modified: 2026-12-07 06:02 UTC
 ! Expires: 2 Days (Update Frequency)
 ! Description: Web Annoyances Ultralist Sublist for empty advertising placeholders.
 ! Homepage: https://github.com/LanikSJ/webannoyances
@@ -190,7 +190,6 @@ crooksandliars.com##.clab-inline, .pane-cl-ad-blocks-5, .pane-cl-ad-blocks-6
 ctvnews.ca##.mobileBoxAd
 cubbiescrib.com###Adfactory_mobile_inline_300x250__mobile, #pinned-ad
 curbed.com##.m-ad
-sedsports.com###ads_overlay, #awtsbox
 dailycaller.com##.ad, [class*="index__adWrapper--"]
 dailycaller.com,fark.com,poynter.org##.ad_container
 dailyfx.com##.text-center:has-text(/Advertisement/)
@@ -343,10 +342,9 @@ ipvm.com##.inserted-ad-container
 ir.net##.mh-sidebar, .post-ad
 irishmirror.ie##[data-testid="commercial-above-header-box-1"]
 istheservicedown.com##.section-promoted-head
-itunescharts.net##.ad_responsive
 journals.sagepub.com##.topLeaderboardContainer
-jpost.com##.margin-container-right .hide-for-premium .OUTBRAIN:upward(2)
 jpost.com##.OUTBRAIN, .fake-container-for-outbrain-sticky.one-row, .line-left-side-before-and-after-container, .one-row.line-one-row-before-and-after-container
+jpost.com##.margin-container-right .hide-for-premium .OUTBRAIN:upward(2)
 justthenews.com###block-sitewideleaderboard, #div-adh-div-gpt-ad-adhesion
 kbb.com###toolbarAdLabel
 kiplinger.com##.kip-advertisement
@@ -543,6 +541,7 @@ scmp.com##.advert, .article-list__inline-ad, .details__topics-ad, .header-ad-slo
 screendaily.com###div-gpt-billboard
 screenrant.com##.ad-zone, .ad-zone-container
 seattletimes.com##.ad-continue-link, .native-ad-article, .top-ad-fixed
+sedsports.com###ads_overlay, #awtsbox
 seeker.com###header-ad, .ad-container
 seekingalpha.com###DFP_1, #article-left-slot-2, #f-and, #f-ios, #midArticleAdContainer, #news-left-slot-1, #news_headlines, .and-svg.app-and, .sa-app-banner-directive, .sa-uppercase.sa-article-read-full-article-btn, [data-test-id="ad-slot-list"], [data-test-id="recommended-section"], [id^="ad-slot-"]
 self.com###box-ad-sidebar\ ads-container-item, .cns-ads-stage
@@ -720,8 +719,8 @@ wvillustrated.com###WNAd104-Sticky
 wwd.com##.wwd-in-article-ad
 www.yahoo.com##[id*="modal-sidekick-"] li span[class="sponsored"]:upward(4)
 xfinity.com##._visible.x-ui-theme--dark.upsell-filter--top.upsell-filter.flex, .ad-container
-yahoo.com###viewer-LDRB-iframe, #viewer-LREC-iframe:upward(2)
 yahoo.com###YDC-MainCanvasLeadAd-Composite, #danafarberpromo, #defaultdestLREC, #fantasyshoppromo, #get-the-app, #mega-banner, #mega-banner-wrapper, #mrt-node-Lead-2-AbPromo, #sda-LDRB, #sda-MON, #sdaAdvText-INARTICLE, #sportsshop-promo, #uh-scroll-promo, #unblock-instructions, #unblock-intstructions, #viewer-LDRB, #yset-search-upsell-container, #yucs-top-ff-promo, .H-fixed.Ad, .ginsuAd, .nr-applet-main-nav-right, .sponsored, .td-applet-canvass
+yahoo.com###viewer-LDRB-iframe, #viewer-LREC-iframe:upward(2)
 yardbarker.com###footer_ad_outer
 yoursports.*,yrsprts.*###streambutton, #watchMe, .w3-button[href*="a?watch="], .w3-center[href*="/s?watch="], .w3-center.w3-container > .w3-bar, .w3-display-middle.w3-tiny > [href^="s"], a[href*="/s.php?"], center > [href*="/bet"], center > [href*="footylight.com/game/"], img#close, [style*="overflow:hidden;margin:0 auto;position:absolute;z-index:3;"]
 yt5s.com##.is-rolledUp.js-extension.extension
