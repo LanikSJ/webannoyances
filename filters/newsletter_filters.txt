@@ -1,7 +1,7 @@
 ! Title: Web Annoyances Ultralist - Newsletter Subscription Filters
-! Checksum: rVi_SGs-njf1iOYYOVtN1Q
-! Version: 202611302047
-! Last modified: 2026-11-30 20:47 UTC
+! Checksum: IYLjUTg3RnfG9kyVlVmZBw
+! Version: 202612150425
+! Last modified: 2026-12-15 04:25 UTC
 ! Expires: 2 Days (Update Frequency)
 ! Description: Web Annoyances Ultralist Sublist for newsletter annoyances - Remove newsletter & other subscription cosmetic elements.
 ! Homepage: https://github.com/LanikSJ/webannoyances
@@ -169,7 +169,6 @@ databreachtoday.com###section-newsletter-blk
 datacenterdynamics.com##.block-form
 daveramsey.com##.AsideContent-item--newsletter
 deadline.com##.widget-newsletter
-defenseindustrydaily.com###nwslttrEntrySubForm
 delanceyplace.com##.ctct-embed-signup
 deseretnews.com###react_wrapper_edition_newsletter_signup, #react_wrapper_home_newsletter_large
 designboom.com###NewsletterBox_dynamic, #NewsletterBox_dynamic_0
